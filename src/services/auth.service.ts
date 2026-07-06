@@ -1,6 +1,6 @@
 
 import axios from 'axios';
-import {UsuarioLogin, UsuarioRegistro} from '../types/auth.types';
+import type{UsuarioLogin, UsuarioRegistro} from '../types/auth.types';
 
 // 1. Definimos la URL base de tu backend de Spring Boot
 const API_URL ='http:localhost:8080/api';
