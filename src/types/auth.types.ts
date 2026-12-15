@@ -1,12 +1,12 @@
 export interface UsuarioLogin {
     correo: string;
-    contrasena: string;
+    contraseña: string;
 }
 
 export interface UsuarioRegistro {
     nombre: string;
     telefono: string;
     correo: string;
-    contrasena: string;
+    contraseña: string;
     rol: 'CLIENTE' | 'ARTISTA'; // TypeScript restringe que solo existan estos dos roles
 }
