@@ -1,3 +1,8 @@
+## 🌐 Sitio en vivo
+
+Puedes explorar la aplicación desplegada en: [Paíto Eventos](https://paito-eventos.vercel.app/)
+
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
