@@ -1,31 +1,62 @@
+<!-- Define que este documento utiliza el estándar moderno HTML5 -->
 <!doctype html>
+
+<!-- Etiqueta raíz del sitio; "lang='es'" indica a navegadores y buscadores que el idioma es español -->
 <html lang="es">
+  
+  <!-- Contiene metadatos, configuraciones y enlaces que no se ven directamente en la página, pero controlan cómo funciona -->
   <head>
+    <!-- Establece la codificación de caracteres UTF-8 para mostrar tildes (Paíto), eñes y símbolos sin errores -->
     <meta charset="UTF-8" />
+    
+    <!-- Define el favicon (el ícono pequeño que aparece en la pestaña del navegador) en formato PNG -->
     <link rel="icon" type="image/png" href="/icono-navegador-paito-eventos-v1.png" />
+    
+    <!-- Define el ícono que aparecerá si alguien guarda tu página en la pantalla de inicio de un iPhone o iPad -->
     <link rel="apple-touch-icon" href="/favicon-paito.png" />
+    
+    <!-- Configura el diseño responsivo para que la web se adapte correctamente al ancho de pantallas de celulares -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- SEO básico -->
+    <!-- Título principal que se muestra en la pestaña del navegador y como enlace azul en los resultados de Google -->
     <title>Paíto Eventos | Contrata músicos y bandas</title>
+    
+    <!-- Resumen de tu página que Google suele mostrar debajo del título en los resultados de búsqueda -->
     <meta
       name="description"  
       content="Paíto Eventos es una plataforma gratuita para conectar clientes con músicos, solistas y bandas en Cúcuta y Norte de Santander."
     />
+    
+    <!-- Autoriza a los robots de buscadores (como Google) a indexar esta página y seguir sus enlaces -->
     <meta name="robots" content="index, follow" />
+    
+    <!-- Indica cuál es la URL oficial y principal de esta página para evitar problemas de contenido duplicado -->
     <link rel="canonical" href="https://paito-eventos.vercel.app/" />
 
-    <!-- Vista previa al compartir en WhatsApp, Facebook, LinkedIn, etc. -->
+    <!-- Vista previa al compartir en WhatsApp, Facebook, LinkedIn, etc. (Protocolo Open Graph) -->
+    <!-- Título en negrita que aparece en la tarjeta cuando compartes el enlace en redes o chats -->
     <meta property="og:title" content="Paíto Eventos | Músicos y bandas en Cúcuta" />
+    
+    <!-- Texto descriptivo que acompaña al título dentro de la tarjeta de vista previa -->
     <meta
       property="og:description"
       content="Encuentra y contrata músicos y agrupaciones para eventos en Cúcuta y El Zulia."
     />
+    
+    <!-- Especifica que el enlace corresponde a un sitio web general (y no a un artículo o video) -->
     <meta property="og:type" content="website" />
+    
+    <!-- Define la dirección web exacta que quedará asociada a esa tarjeta compartida -->
     <meta property="og:url" content="https://paito-eventos.vercel.app/" />
   </head>
+
+  <!-- Contiene todo el contenido visual que el usuario ve e interactúa en pantalla -->
   <body>
+    <!-- Contenedor vacío donde React inyectará y renderizará toda tu aplicación web -->
     <div id="root"></div>
+    
+    <!-- Carga el archivo principal de TypeScript/React que arranca toda la lógica e interfaz del sitio -->
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
