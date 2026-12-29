@@ -1,0 +1,8 @@
+# Aplica las siguientes reglas a todos los robots de buscadores (Google, Bing, etc.)
+User-agent: *
+
+# Permite que los buscadores rastreen todas las rutas públicas del sitio
+Allow: /
+
+# Indica a los buscadores dónde encontrar el mapa del sitio para descubrir las URLs
+Sitemap: https://paito-eventos.vercel.app/sitemap.xml
